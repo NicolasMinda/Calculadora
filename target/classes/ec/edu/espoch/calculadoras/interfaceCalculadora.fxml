@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox alignment="CENTER" spacing="18" styleClass="main-container" stylesheets="@css/Styles.css" xmlns="http://javafx.com/javafx/13" xmlns:fx="http://javafx.com/fxml/1" fx:controller="ec.edu.espoch.calculadoras.controller.interfaces.InterfaceCalculadoraController">
+
+    <padding>
+        <Insets bottom="35" left="35" right="35" top="35" />
+    </padding>
+
+    <Label styleClass="title-label" text="TechCalc" />
+
+    <VBox alignment="CENTER" spacing="25" styleClass="calculator-card">
+
+        <HBox alignment="CENTER" spacing="20">
+            <TextField fx:id="txtNumeroUno" opacity="0.80" promptText="Número Uno" styleClass="input-field" />
+            <TextField fx:id="txtNumeroDos" opacity="0.80" promptText="Número Dos" styleClass="input-field" />
+        </HBox>
+
+        <VBox alignment="CENTER" spacing="35">
+            
+            <HBox alignment="CENTER" spacing="25">
+                <Button onAction="#sumarNumeros" styleClass="sum-button" text="Sumar" />
+                <Button onAction="#restarNumeros" styleClass="sum-button" text="Restar" />
+            </HBox>
+
+            <HBox alignment="CENTER" spacing="25">
+                <Button onAction="#multiplicarNumeros" styleClass="sum-button" text="Multiplicar" />
+                <Button onAction="#dividirNumeros" styleClass="sum-button" text="Dividir" />
+            </HBox>
+
+            <HBox alignment="CENTER" spacing="25">
+                <Button onAction="#limpiarCampos" styleClass="clear-button" text="Limpiar" />
+            </HBox>
+
+        </VBox>
+
+        <Label fx:id="lblResultado" styleClass="result-label" text="Tu Resultado Es : " />
+
+    </VBox>
+
+</VBox>
